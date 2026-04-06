@@ -1,0 +1,4 @@
+version: '3'
+services:
+  spark:
+    image: bitnami/spark:latest
